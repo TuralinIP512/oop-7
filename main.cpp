@@ -7,6 +7,8 @@
 #include "PaidStudent.h"
 #include <iostream>
 
+using namespace std;
+
 int main() {
     // final version
     BudgetStudent shirov("Shirov", 1500);
@@ -14,6 +16,10 @@ int main() {
     PaidStudent kolmakov("Kolmakov", 2000000);
     Professor schpigel("Schpigel");
     Professor nilov("Nilov");
+
+    cout << shirov.getName() + " " << shirov.getStatus() + " (tuition):" << shirov.getTuition() << "\n";
+    cout << alehina.getName() + " " << alehina.getStatus() + " (tuition):" << alehina.getTuition() << "\n";
+    cout << kolmakov.getName() + " " << kolmakov.getStatus() + " (tuition):" << kolmakov.getTuition() << "\n";
 
     // Course optics("Optics", &nilov);
     // optics.addTopic("lenses");
@@ -106,4 +112,4 @@ int main() {
 }
 
 
-// g++ -Wall main.cpp Course.cpp Professor.cpp Student.cpp BudgetStudent.cpp PaidStudent.cpp -o lab6
+// g++ -Wall main.cpp Course.cpp Professor.cpp Student.cpp BudgetStudent.cpp PaidStudent.cpp -o lab7

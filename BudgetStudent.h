@@ -10,9 +10,11 @@ private:
 public:
     BudgetStudent(const std::string& name, int scholarship);
 
-    std::string getStatus() const;
+    std::string getStatus() const override;
 
     int getScholarship() const;
+
+    int getTuition() const override;
 };
 
 #endif

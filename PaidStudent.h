@@ -10,9 +10,9 @@ private:
 public:
     PaidStudent(const std::string& name, int tuition);
 
-    std::string getStatus() const;
+    std::string getStatus() const override;
 
-    int getTuition() const;
+    int getTuition() const override;
 };
 
 #endif
