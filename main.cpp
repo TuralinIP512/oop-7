@@ -21,6 +21,20 @@ int main() {
     cout << alehina.getName() + " " << alehina.getStatus() + " (tuition):" << alehina.getTuition() << "\n";
     cout << kolmakov.getName() + " " << kolmakov.getStatus() + " (tuition):" << kolmakov.getTuition() << "\n";
 
+
+    vector<Student*> all = {&shirov, &alehina, &kolmakov};
+    for (Student* s : all) {
+        cout << s->getName() << " (" << s->getStatus() << "): "
+                << s->getTuition() << "\n";
+    }
+
+    int total = 0;
+    for (Student* s : all) {
+        total += s->getTuition();
+    }
+    cout << "Total tuition: " << total << "\n";
+
+
     // Course optics("Optics", &nilov);
     // optics.addTopic("lenses");
     // optics.addTopic("geometry of light spreading");

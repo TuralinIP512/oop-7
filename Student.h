@@ -23,9 +23,9 @@ public:
 
     virtual ~Student() = default;
 
-    virtual std::string getStatus() const = 0;
+    std::string getStatus() const {};
 
-    virtual int getTuition() const = 0;
+    int getTuition() const {};
 
     int getScholarship() const;
 };
